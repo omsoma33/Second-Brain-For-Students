@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Second Brain – AI Study Tutor</title>
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom styles (loaded after Tailwind so overrides apply) -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- React 18 -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+  <!-- Babel standalone (JSX transpiler) -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- Lucide React (UMD build → window.LucideReact) -->
+  <script src="https://unpkg.com/lucide-react/dist/umd/lucide-react.js"></script>
+</head>
+<body class="m-0 p-0 overflow-hidden">
+
+  <!-- React mounts here -->
+  <div id="root"></div>
+
+  <!-- App logic — transpiled in-browser by Babel -->
+  <script type="text/babel" src="app.js" data-presets="react"></script>
+
+</body>
+</html>

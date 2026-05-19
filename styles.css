@@ -1,0 +1,64 @@
+/* ================================================================
+   Second Brain — Custom Stylesheet
+   Loaded after Tailwind so overrides always win.
+   ================================================================ */
+
+/* ---------- Google Fonts ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Geist:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ---------- Custom font utilities ---------- */
+.font-sans  { font-family: 'Geist', system-ui, -apple-system, sans-serif; }
+.font-serif { font-family: 'Fraunces', Georgia, serif; font-optical-sizing: auto; }
+.font-mono  { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+
+/* ---------- Micro typography scale ---------- */
+.tx-9  { font-size:  9px; line-height: 12px; }
+.tx-10 { font-size: 10px; line-height: 14px; }
+.tx-11 { font-size: 11px; line-height: 15px; }
+.tx-13 { font-size: 13px; line-height: 18px; }
+.tx-15 { font-size: 15px; line-height: 1.6;  }
+
+/* ---------- Letter-spacing scale ---------- */
+.tr-18 { letter-spacing: 0.18em; }
+.tr-20 { letter-spacing: 0.20em; }
+.tr-22 { letter-spacing: 0.22em; }
+.tr-25 { letter-spacing: 0.25em; }
+
+/* ---------- Layout helpers ---------- */
+.max-w-prompt { max-width: 200px; }
+.w-sidebar    { width: 280px;     }
+.min-h-input  { min-height: 52px; }
+.max-h-input  { max-height: 180px; }
+
+/* ---------- Animations ---------- */
+@keyframes message-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0);   }
+}
+.animate-message-in { animation: message-in 0.35s ease-out; }
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+.animate-fade-in { animation: fade-in 0.2s ease-out; }
+
+@keyframes glow-pulse {
+  0%,  100% { opacity: 0.4; }
+  50%        { opacity: 0.7; }
+}
+.animate-glow-pulse { animation: glow-pulse 3s ease-in-out infinite; }
+
+/* ---------- Scrollbar styling ---------- */
+.sidebar-scroll::-webkit-scrollbar       { width: 6px; height: 6px; }
+.sidebar-scroll::-webkit-scrollbar-track { background: transparent; }
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+}
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ---------- Group-hover opacity helper ---------- */
+.group:hover .group-hover\:opacity-100 { opacity: 1 !important; }
